@@ -4,7 +4,7 @@
 
 Code for *Barycentric Guidance: Turning Foundation Image Editors into Continuous Affective Controllers* (NeurIPS 2026).
 
-Barycentric guidance enables valence-arousal (VA) based image editing by mapping combinations of discrete emotion prompts to VA points. This repo focuses on the core experiment of the paper, facial expression editing with FLUX.2-dev, and includes both the baseline Barycentric Guidance method and latent-space face morphing to improve smoothness. Other supported editors include **FLUX.2-klein-4B**, **FLUX.2-klein-9B**, and **Qwen-Image-Edit-2511**.
+Barycentric guidance enables valence-arousal (VA) based image editing by mapping combinations of discrete emotion prompts to VA points. This repo focuses on the core experiment of the paper, facial expression editing with **FLUX.2-dev**, and includes both the baseline Barycentric Guidance method and latent-space face morphing to improve smoothness. Other supported editors include **FLUX.2-klein-4B**, **FLUX.2-klein-9B**, and **Qwen-Image-Edit-2511**.
 
 ## Installation
 
